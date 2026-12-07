@@ -1,0 +1,10 @@
+node_modules
+out
+dist
+.DS_Store
+.env
+*.local
+
+# 真实宝宝照片/视频默认不进 Git。把素材放在这里，只在本地渲染。
+public/family/
+
